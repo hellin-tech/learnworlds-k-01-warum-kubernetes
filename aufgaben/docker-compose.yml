@@ -1,0 +1,33 @@
+# NovaTech IoT-Plattform (Docker Compose – aktueller Stand)
+# Starte mit: docker compose up -d
+# Teste die Grenzen: docker compose up --scale api=3
+version: "3.8"
+
+services:
+  api:
+    image: nginx:1.25-alpine  # Simuliert den API-Server
+    ports:
+      - "3000:80"
+    restart: unless-stopped
+
+  mqtt:
+    image: eclipse-mosquitto:2
+    ports:
+      - "1883:1883"
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: novatech
+      POSTGRES_PASSWORD: dev-password
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  grafana:
+    image: grafana/grafana:10.2.0
+    ports:
+      - "4000:3000"
+
+volumes:
+  pgdata:
