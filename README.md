@@ -10,8 +10,21 @@ NovaTechs IoT-Plattform läuft als Docker-Compose-Stack auf einem einzelnen Serv
 - Kubernetes im Ökosystem der Orchestrierungstools einordnen
 
 ## Voraussetzungen
-- Docker-Kenntnisse (Einheiten D-01 bis D-08)
-- Grundverständnis von Containern, Netzwerken, Volumes
+
+- GitHub-Konto
+- Zugriff auf GitHub Codespaces
+- Grundlegende Kenntnisse im Umgang mit dem Terminal
+
+Docker, kubectl, minikube und Helm werden automatisch
+in der Cloud-Entwicklungsumgebung bereitgestellt.
+Eine lokale Installation ist nicht notwendig.
+
+### Entwicklungsumgebung starten
+
+1. Öffne das Repository auf GitHub
+2. Klicke auf **Code** → **Codespaces** → **Create codespace on main**
+3. Die Entwicklungsumgebung wird automatisch vorbereitet. Der erste Start und das Einrichten des Kubernetes-Clusters können einige Minuten dauern.
+
 
 ## Aufgaben
 
